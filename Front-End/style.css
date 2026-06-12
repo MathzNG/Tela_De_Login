@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+
+body {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('imagens/thumb-1920-1354199.jpeg') no-repeat center center / cover;
+}
+
+.container {
+    width: 350px;
+    padding: 40px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+}
+
+/* Garante que os blocos internos sigam o fluxo correto */
+#loginSection, #registerSection {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.container h1 {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    color: #fff; /* Alterado para branco para combinar com o tema glassmorphism */
+}
+
+.container label {
+    color: #fff; /* Alterado para branco para melhor contraste */
+    font-size: 14px;
+    font-style: oblique;
+    font-weight: 600;
+}
+
+.container input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.12);
+    transition: 0.3s;
+    color: white;
+}
+
+/* input password */
+.password-box {
+    position: relative;
+    width: 100%;
+}
+
+.password-box input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.6);
+    transition: 0.2s ease;
+}
+
+.toggle-password:hover {
+    color: rgba(255, 255, 255, 1);
+}
+
+.icon-eye {
+    width: 18px;
+    height: 18px;
+}
+
+/* Classe utilitária para esconder elementos */
+.hidden {
+    display: none !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px rgba(255, 255, 255, 0.15) inset;
+    -webkit-text-fill-color: white;
+    transition: background-color 9999s ease-in-out 0s;
+}
+
+.container input:focus {
+    outline: none;
+    border: 1px solid #AA0000;
+    box-shadow: 0 0 10px #AA0000;
+}
+
+.container input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* começo botão */
+.btn {
+    display: block;
+    width: 200px;
+    height: 50px;
+    margin: 15px auto 0 auto;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: linear-gradient(45deg, #AF4C3C, #576FE6);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.btn:hover {
+    transform: scale(1.04);
+    filter: brightness(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.forgot-password {
+    display: flex;
+    justify-content: right;
+    color: #fff;
+    font-size: small;
+    text-decoration: none;
+}
+
+.no-account {
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    font-size: small;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+/* Garante o comportamento em coluna para ambas as seções */
+#loginSection, #registerSection {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+/* Oculta os elementos com prioridade máxima */
+.hidden {
+    display: none !important;
+}
+
+/* Garante o alinhamento centralizado do link no fundo */
+.no-account {
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    font-size: small;
+    text-decoration: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.no-account:hover {
+    text-decoration: underline;
+}

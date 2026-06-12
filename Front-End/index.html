@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    <title>Acesso</title>
+</head>
+<body>
+    
+    <main>
+      <div class="left">
+
+        <form class="container" id="authForm">
+
+          <div id="loginSection">
+            <h1 class="titulo">Faça seu login</h1>
+
+            <label for="username">Usuário</label>
+            <input type="text" id="username" placeholder="Digite seu usuário">
+
+            <label for="password">Senha</label>
+            <div class="password-box">
+              <input type="password" id="password" placeholder="Digite sua senha">
+              <button type="button" class="toggle-password" onclick="togglePassword('password', 'eyeOpen', 'eyeClosed')">
+                <svg class="icon-eye" id="eyeOpen" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path fill="currentColor" d="M12 5c-7 0-10 7-10 7s3 7 10 7 10-7 10-7s-3-7-10-7zm0 12a5 5 0 1 1 0-10a5 5 0 0 1 0 10z"/>
+                </svg>
+                <svg class="icon-eye hidden" id="eyeClosed" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path fill="currentColor" d="M2 4l18 18l1.4-1.4L3.4 2.6L2 4zm10 3c7 0 10 7 10 7a13.2 13.2 0 0 1-4.2 5.1l-1.5-1.5A5 5 0 0 0 12 9c-.6 0-1.2.1-1.7.3L8.8 7.8A9.8 9.8 0 0 1 12 7zm-7.9 2.1l2.2 2.2A9.9 9.9 0 0 0 2 11s3 7 10 7a10 10 0 0 0 4.5-1l2.3 2.3L20 20l-2-2z"/>
+                </svg>
+              </button>
+            </div>
+
+            <button type="submit" class="btn">Login</button>
+            <a href="#" id="goToRegister" class="no-account">Não possui uma conta? Cadastre-se</a>
+          </div>
+
+          <div id="registerSection" class="hidden">
+            <h1 class="titulo">Criar conta</h1>
+
+            <label for="regUsername">Escolha um Usuário</label>
+            <input type="text" id="regUsername" placeholder="Digite o usuário desejado">
+
+            <label for="regPassword">Crie uma Senha</label>
+            <div class="password-box">
+              <input type="password" id="regPassword" placeholder="Digite uma senha forte">
+              <button type="button" class="toggle-password" onclick="togglePassword('regPassword', 'eyeOpenReg', 'eyeClosedReg')">
+                <svg class="icon-eye" id="eyeOpenReg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path fill="currentColor" d="M12 5c-7 0-10 7-10 7s3 7 10 7 10-7 10-7s-3-7-10-7zm0 12a5 5 0 1 1 0-10a5 5 0 0 1 0 10z"/>
+                </svg>
+                <svg class="icon-eye hidden" id="eyeClosedReg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                  <path fill="currentColor" d="M2 4l18 18l1.4-1.4L3.4 2.6L2 4zm10 3c7 0 10 7 10 7a13.2 13.2 0 0 1-4.2 5.1l-1.5-1.5A5 5 0 0 0 12 9c-.6 0-1.2.1-1.7.3L8.8 7.8A9.8 9.8 0 0 1 12 7zm-7.9 2.1l2.2 2.2A9.9 9.9 0 0 0 2 11s3 7 10 7a10 10 0 0 0 4.5-1l2.3 2.3L20 20l-2-2z"/>
+                </svg>
+              </button>
+            </div>
+
+            <button type="submit" class="btn">Cadastrar</button>
+            <a href="#" id="goToLogin" class="no-account">Já possui conta? Faça Login</a>
+          </div>
+
+        </form>
+
+      </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

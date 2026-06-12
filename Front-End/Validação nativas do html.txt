@@ -1,0 +1,9 @@
+| Atributo      | Função           |
+| ------------- | ---------------- |
+| `required`    | obrigatório      |
+| `minlength`   | tamanho mínimo   |
+| `maxlength`   | tamanho máximo   |
+| `min`         | valor mínimo     |
+| `max`         | valor máximo     |
+| `pattern`     | regex/padrão     |
+| `placeholder` | texto de exemplo |
